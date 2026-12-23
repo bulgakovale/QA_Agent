@@ -1,0 +1,104 @@
+{
+  "run_id": "run-20261223-192223-17762",
+  "status": "PARTIAL",
+  "source": {
+    "type": "confluence",
+    "page_id": "3178497",
+    "title": "Требования к странице авторизации интернет-магазина: неоднозначность",
+    "url": "https://ufakazna.atlassian.net/wiki/spaces/~70121d265984c1c554926a4b75af37c2ff12f/pages/3178497/-"
+  },
+  "requirement_review": {
+    "agent": "requirement-reviewer",
+    "status": "PARTIAL",
+    "quality_gates": {
+      "requirement_review_gate": "PASSED"
+    },
+    "escalation_needed": false,
+    "summary": {
+      "total_requirements": 20,
+      "confirmed_requirements": 11,
+      "ambiguous_requirements": 9,
+      "conflicting_requirements": 3
+    },
+    "open_questions_count": 18,
+    "conflicts_count": 3,
+    "risks_count": 12,
+    "confirmed_requirement_ids": ["F-01", "F-02", "F-04", "F-06", "F-08", "F-10", "F-11", "F-12", "F-14", "F-17", "F-19"],
+    "blocked_requirement_ids": ["F-03", "F-05", "F-07", "F-09", "F-13", "F-15", "F-16", "F-18", "F-20", "1.2"],
+    "key_ambiguities": [
+      {"requirement": "F-13", "quote": "ограниченный срок действия (несколько минут)", "id": "AMB-001", "severity": "CRITICAL", "question": "Точное значение TTL ссылки/кода восстановления, момент старта отсчёта, поведение при истечении и повторном использовании"},
+      {"requirement": "F-16", "quote": "Чекбокс «Запомнить меня» (несколько дней)", "id": "AMB-002", "severity": "CRITICAL", "question": "Точная длительность срока «Запомнить меня», продлеваемая сущность, состояние по умолчанию, поведение при снятом чекбоксе"},
+      {"requirement": "F-05", "quote": "Кнопка «Войти» активна только при заполненных полях (или валидирует при нажатии)", "id": "AMB-007/CF-003", "severity": "CRITICAL", "question": "Какой из двух взаимоисключающих вариантов поведения кнопки является целевым"}
+    ],
+    "artifact_path": "artifacts/run-20261223-192223-17762/requirement_review.md"
+  },
+  "jira": {
+    "agent": "task-designer",
+    "status": "SUCCESS",
+    "project": "KAN",
+    "created_ids": ["KAN-57", "KAN-58", "KAN-59", "KAN-60", "KAN-61", "KAN-62", "KAN-63", "KAN-64", "KAN-65", "KAN-66"],
+    "new_created_ids": ["KAN-60", "KAN-61", "KAN-62", "KAN-63", "KAN-64", "KAN-65", "KAN-66"],
+    "reused_ids": ["KAN-57", "KAN-58", "KAN-59"],
+    "coverage": {
+      "F-01": "KAN-57",
+      "F-02": "KAN-58",
+      "F-04": "KAN-59",
+      "F-06": "KAN-60",
+      "F-08": "KAN-59",
+      "F-10": "KAN-61",
+      "F-11": "KAN-62",
+      "F-12": "KAN-63",
+      "F-14": "KAN-64",
+      "F-17": "KAN-65",
+      "F-19": "KAN-66"
+    },
+    "blocked_not_created": ["F-03", "F-05", "F-07", "F-09", "F-13", "F-15", "F-16", "F-18", "F-20", "1.2"],
+    "quality_gates": {
+      "task_design_gate": "PASSED",
+      "jira_gate": "PASSED"
+    },
+    "errors": [],
+    "artifact_path": "artifacts/run-20261223-192223-17762/jira_tasks.md"
+  },
+  "testomatio": {
+    "agent": "test-designer",
+    "status": "SUCCESS",
+    "project": "new-project-a84a9",
+    "created_suite": "8845d0f9",
+    "suite_title": "Страница авторизации (Confluence 3178497)",
+    "created_ids": ["33686e7c", "1feeaaa2", "17c68770", "42fbadee", "4342c844", "bf227ea5", "07659d5c", "00bd7448", "44638722", "23217e9a", "12c5e79a"],
+    "reused_ids": ["06f902ca", "85fd7cde", "cd08f78a", "b753ffca", "d1a63915", "ec73809b"],
+    "coverage": {
+      "F-01": ["06f902ca"],
+      "F-02": ["85fd7cde", "cd08f78a", "b753ffca"],
+      "F-04": ["d1a63915", "ec73809b"],
+      "F-06": ["33686e7c", "1feeaaa2", "17c68770"],
+      "F-08": ["d1a63915", "ec73809b"],
+      "F-10": ["42fbadee"],
+      "F-11": ["4342c844"],
+      "F-12": ["bf227ea5", "07659d5c"],
+      "F-14": ["00bd7448"],
+      "F-17": ["44638722", "23217e9a"],
+      "F-19": ["12c5e79a"]
+    },
+    "blocked_not_tested": ["F-03", "F-05", "F-07", "F-09", "F-13", "F-15", "F-16", "F-18", "F-20", "1.2"],
+    "quality_gates": {
+      "test_design_gate": "PASSED",
+      "testomat_io_gate": "PASSED"
+    },
+    "errors": [],
+    "artifact_path": "artifacts/run-20261223-192223-17762/test_model.md",
+    "artifact_paths": [
+      "artifacts/run-20261223-192223-17762/test_model.md",
+      "artifacts/run-20261223-192223-17762/testomat_test_model.md"
+    ]
+  },
+  "escalation": {
+    "required": false,
+    "human_clarification_required": true,
+    "reason": "AMBIGUOUS_AND_INCOMPLETE_REQUIREMENTS",
+    "blocking_requirements": ["F-13", "F-16", "F-05", "F-09", "F-20", "F-03", "F-07", "F-15", "F-18", "1.2"],
+    "required_action": "Направить владельцу требований (Валерия Булгакова) 19 вопросов из раздела 4 requirement_review.md; после получения ответов и внесения их в Confluence повторить ревью заблокированной части и дополнить задачи Jira и тестовую модель. До получения ответов заблокированные требования не реализуются и не тестируются."
+  },
+  "final_gate": "PARTIAL"
+}

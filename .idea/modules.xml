@@ -2,7 +2,7 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/QA Agent.iml" filepath="$PROJECT_DIR$/QA Agent.iml" />
+      <module fileurl="file://$PROJECT_DIR$/QA_Agent.iml" filepath="$PROJECT_DIR$/QA_Agent.iml" />
     </modules>
   </component>
 </project>

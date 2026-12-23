@@ -1,0 +1,41 @@
+{
+  "run_id": "run-20261223-191344-23329",
+  "status": "SUCCESS",
+  "source": {
+    "type": "confluence",
+    "page_id": "2916353",
+    "title": "Требования к странице авторизации интернет-магазина (позитивный сценарий)"
+  },
+  "requirement_review": {
+    "status": "SUCCESS",
+    "quality_gates": { "requirement_review_gate": "PASSED" },
+    "escalation_needed": false,
+    "summary": {
+      "total_requirements": 3,
+      "confirmed_requirements": 3,
+      "ambiguous_requirements": 0,
+      "conflicting_requirements": 0
+    },
+    "artifact_path": "artifacts/run-20261223-191344-23329/requirement_review.md"
+  },
+  "jira": {
+    "status": "SUCCESS",
+    "project": "KAN",
+    "created_ids": ["KAN-57", "KAN-58", "KAN-59"],
+    "quality_gates": { "task_design_gate": "PASSED", "jira_gate": "PASSED" },
+    "errors": [],
+    "artifact_path": "artifacts/run-20261223-191344-23329/jira_tasks.md"
+  },
+  "testomatio": {
+    "status": "SUCCESS",
+    "project": "new-project-a84a9",
+    "suite_id": "e02339fd",
+    "created_ids": ["06f902ca", "85fd7cde", "cd08f78a", "b753ffca", "d1a63915", "ec73809b"],
+    "quality_gates": { "test_design_gate": "PASSED", "testomat_io_gate": "PASSED" },
+    "errors": [],
+    "warnings": [
+      "Необязательная операция связывания тестов с Jira-задачами через Testomat.io API вернула 400: No connected Jira project for KAN-57/58/59. Трассировка сохранена в описании тестов."
+    ],
+    "artifact_path": "artifacts/run-20261223-191344-23329/test_model.md"
+  }
+}

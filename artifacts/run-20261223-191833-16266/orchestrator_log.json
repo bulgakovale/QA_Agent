@@ -1,0 +1,57 @@
+{
+  "run_id": "run-20261223-191833-16266",
+  "status": "REQUIRES_HUMAN_DECISION",
+  "source": {
+    "type": "confluence",
+    "page_id": "3571713",
+    "title": "Требования к странице авторизации интернет-магазина: противоречия",
+    "url": "https://ufakazna.atlassian.net/wiki/pages/3571713"
+  },
+  "requirement_review": {
+    "agent": "requirement-reviewer",
+    "status": "REQUIRES_HUMAN_DECISION",
+    "quality_gates": {
+      "requirement_review_gate": "PASSED"
+    },
+    "escalation_needed": true,
+    "summary": {
+      "total_requirements": 21,
+      "confirmed_requirements": 8,
+      "ambiguous_requirements": 11,
+      "conflicting_requirements": 2
+    },
+    "open_questions_count": 16,
+    "conflicts_count": 3,
+    "risks_count": 11,
+    "artifact_path": "artifacts/run-20261223-191833-16266/requirement_review.md"
+  },
+  "jira": {
+    "status": "SKIPPED",
+    "reason": "Workflow остановлен на этапе Escalation Handling: requirement-reviewer вернул status=REQUIRES_HUMAN_DECISION и escalation_needed=true из-за критического противоречия F-05 и F-21. Создание Jira-задач не выполнялось.",
+    "created_ids": [],
+    "quality_gates": {
+      "task_design_gate": "FAILED",
+      "jira_gate": "FAILED"
+    },
+    "errors": [],
+    "artifact_path": null
+  },
+  "testomatio": {
+    "status": "SKIPPED",
+    "reason": "Workflow остановлен на этапе Escalation Handling: требуется решение владельца требований по критическим конфликтам до test-design и создания тестов. Создание тестовых сущностей в Testomat.io не выполнялось.",
+    "created_ids": [],
+    "quality_gates": {
+      "test_design_gate": "FAILED",
+      "testomat_io_gate": "FAILED"
+    },
+    "errors": [],
+    "artifact_path": null
+  },
+  "escalation": {
+    "required": true,
+    "reason": "CRITICAL_CONFLICT_IN_REQUIREMENTS",
+    "blocking_questions": ["OQ-001", "OQ-002"],
+    "blocking_conflicts": ["CF-001", "CF-002"],
+    "required_action": "Получить от владельца требований приоритетное решение по F-05 и F-21, а также по механизму работы кнопки «Войти» в F-05; затем устранить неопределённости OQ-003…OQ-013 и повторить этапы task-design и test-design."
+  }
+}
